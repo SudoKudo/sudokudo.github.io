@@ -7,6 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Steffen Camarato | Engineering &amp; AI Security</title>
   <meta name="description" content="Lead software systems engineer, UCF doctoral researcher in AI and cybersecurity, IEEE STEM Champion, and Marine Corps veteran.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#121b18" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#fafbf9">
 
   <link rel="canonical" href="https://sudokudo.github.io/"><meta property="og:url" content="https://sudokudo.github.io/"><meta property="og:image" content="https://sudokudo.github.io/assets/images/portrait-840.jpg"><meta property="og:image:alt" content="Steffen Camarato">
@@ -17,7 +19,7 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <script src="script.js"></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -27,6 +29,19 @@
       <a class="brand" href="index.html" aria-label="Steffen J. Camarato home">SC<span aria-hidden="true">.</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">+</span></button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="work.html">Experience</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="service.html">Community</a><a href="veterans.html">Veterans</a><a href="https://www.linkedin.com/in/sjcamarato/" target="_blank" aria-describedby="new-tab-note" rel="noopener noreferrer">Contact</a></nav>
+      <label class="theme-picker" for="theme" hidden>
+        <span class="visually-hidden">Color theme</span>
+        <svg width="34" height="22" viewBox="0 0 34 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g class="theme-sun"><circle cx="11" cy="11" r="4"/><path d="M11 1v2.5M11 18.5V21M1 11h2.5M18.5 11H21M4 4l1.8 1.8M16.2 16.2L18 18M4 18l1.8-1.8M16.2 5.8L18 4"/></g>
+          <path class="theme-moon" d="M20 13a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/>
+          <path d="m26 10 3 3 3-3"/>
+        </svg>
+        <select id="theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
     </header>
     <main id="main" tabindex="-1"><section class="home-intro">
   <p class="eyebrow">Engineer · Researcher · STEM advocate</p>
