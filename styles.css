@@ -105,7 +105,7 @@ button, summary { font: inherit; }
 .organization { font-size: .9375rem; margin-top: .55rem; }
 .entry-summary { margin-top: .9rem; max-width: 65ch; }
 .engineering-case { border-top: 1px solid var(--line); }
-.engineering-case > h2 { max-width: 720px; margin-top: .75rem; margin-bottom: 1.5rem; font-family: var(--serif); font-size: 2rem; font-weight: 400; }
+.engineering-case > :is(h1, h2) { max-width: 720px; margin-top: .75rem; margin-bottom: 1.5rem; font-family: var(--serif); font-size: 2rem; font-weight: 400; }
 .engineering-case dl { max-width: 70ch; }
 .engineering-case dl > div + div { margin-top: 1.25rem; }
 .engineering-case dt { font-weight: 600; font-size: .9375rem; }

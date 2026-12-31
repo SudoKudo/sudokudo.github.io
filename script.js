@@ -1,5 +1,13 @@
 // Progressive enhancement only: page content and links work without JavaScript.
 (() => {
+  // Only the two static Featured pages have a destination. Ignore incoming
+  // parameters and replace this entry so Back goes straight to the referring page.
+  const section = document.currentScript?.dataset.section;
+  if (section) {
+    window.location.replace(section);
+    return;
+  }
+
   // Resolve the saved choice in the head before the page is painted.
   const key = 'portfolio-theme';
   const system = window.matchMedia('(prefers-color-scheme: dark)');
