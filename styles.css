@@ -158,7 +158,7 @@ summary::-webkit-details-marker { display: none; }
 .project-entry { border-top: 1px solid var(--line); }
 .project-entry.with-photo { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 3rem; align-items: start; }
 .project-copy { max-width: 720px; }
-.project-copy h2 { font-family: var(--serif); font-size: 2.1rem; font-weight: 400; margin-top: .65rem; }
+.project-copy :is(h1, h2) { font-family: var(--serif); font-size: 2.1rem; font-weight: 400; margin-top: .65rem; }
 .project-summary { margin-top: 1rem; }
 .project-role, .project-result { font-size: .9375rem; margin-top: .8rem; }
 .project-role > span, .project-result > span { font-weight: 600; color: var(--ink); }
@@ -264,7 +264,7 @@ summary::-webkit-details-marker { display: none; }
   .entry-period > span { display: inline; margin: 0 0 0 .8rem; }
   .education-list li, .training-list li { display: grid; gap: .55rem; }
   .project-entry.with-photo { grid-template-columns: 1fr; gap: 1.4rem; }
-  .project-copy h2 { font-size: 1.9rem; }
+  .project-copy :is(h1, h2) { font-size: 1.9rem; }
   .section-jump { gap: .2rem 1.5rem; }
   .community-jump { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
   .community-jump a { line-height: 1.45; }

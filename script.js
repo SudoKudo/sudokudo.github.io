@@ -1,6 +1,6 @@
 // Progressive enhancement only: page content and links work without JavaScript.
 (() => {
-  // Only the two static Featured pages have a destination. Ignore incoming
+  // Only the static section links have a destination. Ignore incoming
   // parameters and replace this entry so Back goes straight to the referring page.
   const section = document.currentScript?.dataset.section;
   if (section) {
